@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color card_title
+color purple_200
+color purple_500
+color purple_700
+color screen_background
+color teal_200
+color teal_700
+color white
+drawable bags
+drawable clothes
+drawable fridge
+drawable ic_launcher_foreground
+drawable laptop
+drawable speakers
+drawable tv
+id categoryImage
+id categoryRecyclerView
+id categoryTitle
+layout activity_main
+layout item_category_card
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string category_clothes
+style Base.Theme.CardView
+style Theme.CardView
+xml backup_rules
+xml data_extraction_rules

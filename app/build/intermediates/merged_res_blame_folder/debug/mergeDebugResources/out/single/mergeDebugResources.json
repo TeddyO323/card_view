@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_laptop.jpg.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/laptop.jpg"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/xml_backup_rules.xml.flat",
+        "source": "com.example.cardview.app-main-34:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.cardview.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_bags.jpg.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/bags.jpg"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.cardview.app-main-34:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_clothes.jpg.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/clothes.jpg"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.cardview.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.cardview.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_fridge.png.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/fridge.png"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_speakers.jpg.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/speakers.jpg"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/layout_item_category_card.xml.flat",
+        "source": "com.example.cardview.app-main-34:/layout/item_category_card.xml"
+    },
+    {
+        "merged": "com.example.cardview.app-debug-32:/drawable_tv.jpg.flat",
+        "source": "com.example.cardview.app-main-34:/drawable/tv.jpg"
+    }
+]
